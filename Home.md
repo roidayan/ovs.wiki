@@ -39,6 +39,11 @@ Enable TC rule offload in the driver
     # ethtool -K enp4s0f0_0 hw-tc-offload on
     # ethtool -K enp4s0f0_1 hw-tc-offload on
 
+Make sure to bring up the PF and representor netdevices
+
+    # ip link set dev enp4s0f0 up
+    # ip link set dev enp4s0f0_0 up
+    # ip link set dev enp4s0f0_1 up
 
 Enable hardware offload in OVS
 
